@@ -1,0 +1,9 @@
+orjson>=3.10.0
+sortedcontainers>=2.4.0
+aiohttp>=3.10.0
+websockets>=13.0
+python-dotenv>=1.0.1
+prometheus-client>=0.21.0
+redis>=5.1.0
+binance-sdk-derivatives-trading-usds-futures>=8.0.0
+binance-common>=3.0.0
